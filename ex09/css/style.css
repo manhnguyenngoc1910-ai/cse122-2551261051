@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef3f8;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.the-cv {
+    width: 860px;
+    max-width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    background-color: #ffffff;
+    box-shadow: 0 8px 24px rgba(13, 63, 122, 0.14);
+}
+
+.cot-trai {
+    background: linear-gradient(180deg, #0f62c2, #093b7a);
+    color: #ffffff;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.avatar {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #0f62c2;
+    font-size: 36px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.ho-ten {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.chuc-danh {
+    font-size: 13.5px;
+    color: #dceaff;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.lien-he {
+    list-style: none;
+    width: 100%;
+    text-align: left;
+    font-size: 13.5px;
+}
+
+.lien-he li {
+    margin-bottom: 10px;
+    word-break: break-word;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lien-he .icon {
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+.cot-phai {
+    background-color: #ffffff;
+    padding: 28px 32px;
+}
+
+.muc {
+    margin-bottom: 20px;
+}
+
+.muc:last-child {
+    margin-bottom: 0;
+}
+
+.cot-phai h3 {
+    color: #0f62c2;
+    font-size: 16px;
+    font-weight: bold;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #dde6f2;
+}
+
+.cot-phai p {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #333;
+}
+
+.danh-sach-chip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chip {
+    background-color: #e6f0fc;
+    color: #0f62c2;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 5px 14px;
+    border-radius: 999px;
+}
+
+.lien-ket {
+    font-size: 14px;
+    color: #0f62c2;
+}
+
+.lien-ket a {
+    color: #0f62c2;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.lien-ket a:hover {
+    color: #093b7a;
+}
+
+@media (max-width: 700px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+}
