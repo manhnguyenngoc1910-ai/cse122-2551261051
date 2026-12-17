@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff7ed;
+  color: #1f2937;
+}
+
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 26px 28px 28px;
+  box-shadow: 0 10px 28px rgba(194, 65, 12, 0.08);
+}
+
+.dau-form {
+  margin-bottom: 18px;
+}
+
+.dau-form h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #c2410c;
+  margin-bottom: 4px;
+}
+
+.dau-form p {
+  font-size: 13.5px;
+  color: #6b7280;
+}
+
+.truong {
+  margin-bottom: 14px;
+}
+
+.truong label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.truong input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14.5px;
+  color: #111827;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.truong input:focus {
+  border-color: #c2410c;
+}
+
+.truong input.loi {
+  border: 2px solid #dc2626;
+  background-color: #fef2f2;
+}
+
+.truong input.ok {
+  border: 2px solid #16a34a;
+  background-color: #ffffff;
+}
+
+.tb {
+  min-height: 18px;
+  margin-top: 5px;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+.nut-dk {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #c2410c;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.nut-dk:hover {
+  background-color: #9a3412;
+}
+
+.ket-qua {
+  min-height: 20px;
+  margin-top: 12px;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #16a34a;
+}

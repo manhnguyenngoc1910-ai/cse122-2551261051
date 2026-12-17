@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  padding: 22px 24px 24px;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.1);
+  text-align: center;
+}
+
+.to-lich {
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 18px 16px 20px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.nam {
+  color: #c62828;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.thang {
+  color: #1565c0;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.ngay {
+  color: #c62828;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 8px;
+}
+
+.thu {
+  color: #1565c0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.chao {
+  color: #c62828;
+  font-size: 17px;
+  font-style: italic;
+  font-family: "Times New Roman", Times, serif;
+  margin: 16px 0;
+}
+
+#form-lich {
+  border: 2px solid #1565c0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.nhom-truong {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.nhom-truong label {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.nhom-truong input {
+  width: 100%;
+  height: 32px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+  color: #111827;
+  background: #ffffff;
+  outline: none;
+}
+
+.nhom-truong input:focus {
+  border-color: #1565c0;
+}
+
+.nut-in {
+  height: 44px;
+  min-width: 56px;
+  padding: 4px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #546e7a;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.18s ease;
+}
+
+.nut-in:hover {
+  background-color: #455a64;
+}
+
+.thong-bao-loi {
+  min-height: 18px;
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: #c62828;
+}
+
+@media (max-width: 440px) {
+  .khung-bai {
+    padding: 16px;
+  }
+
+  #form-lich {
+    flex-wrap: wrap;
+  }
+}
