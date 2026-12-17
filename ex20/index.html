@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hiệu ứng ảnh CSS3 Filter &amp; Transform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="phong-thi-nghiem">
+    <section class="khung-anh">
+      <div class="doi-tuong-anh hieu-ung-gray" id="doi-tuong-anh">
+        <img src="images/hoahong.gif" alt="Hoa hồng">
+        <p class="chu-nghe-thuat">Special For You</p>
+      </div>
+    </section>
+
+    <nav class="thanh-nut" id="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+      <button type="button" class="nut active" data-effect="hieu-ung-gray">Gray</button>
+      <button type="button" class="nut" data-effect="hieu-ung-xray">Xray</button>
+      <button type="button" class="nut" data-effect="hieu-ung-invert">Invert</button>
+      <button type="button" class="nut" data-effect="hieu-ung-fliph">FlipH</button>
+      <button type="button" class="nut" data-effect="hieu-ung-flipv">FlipV</button>
+      <button type="button" class="nut" data-effect="hieu-ung-glow">Glow</button>
+      <button type="button" class="nut" data-effect="hieu-ung-shadow">Shadow</button>
+      <button type="button" class="nut" data-effect="hieu-ung-bold-shadow">Bold Shadow</button>
+      <button type="button" class="nut" data-effect="hieu-ung-dropshadow">DropShadow</button>
+      <button type="button" class="nut" data-effect="hieu-ung-blur">Blur</button>
+      <button type="button" class="nut" data-effect="hieu-ung-wave">Wave</button>
+      <button type="button" class="nut" data-effect="hieu-ung-mask">Mask</button>
+      <button type="button" class="nut" data-effect="hieu-ung-alpha">Alpha</button>
+    </nav>
+  </main>
+
+  <svg class="svg-bo-loc" aria-hidden="true">
+    <defs>
+      <filter id="wave-filter">
+        <feTurbulence type="turbulence" baseFrequency="0.03 0.08" numOctaves="2" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const doiTuong = document.getElementById('doi-tuong-anh');
+      const thanhNut = document.getElementById('thanh-nut');
+      const cacNut = thanhNut.querySelectorAll('.nut');
+
+      thanhNut.addEventListener('click', function (e) {
+        const nut = e.target.closest('.nut');
+        if (!nut) {
+          return;
+        }
+
+        cacNut.forEach(function (btn) {
+          btn.classList.remove('active');
+        });
+        nut.classList.add('active');
+
+        doiTuong.className = 'doi-tuong-anh ' + nut.getAttribute('data-effect');
+      });
+    })();
+  </script>
+</body>
+</html>

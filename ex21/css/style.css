@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.cong-thong-tin {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 200px 1fr 180px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+}
+
+/* 1. Vùng Banner */
+.vung-banner {
+  grid-area: banner;
+  background: #C62828 url("../images/Nen_banner.jpg") center / cover no-repeat;
+  color: #ffffff;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-banner {
+  height: 44px;
+  width: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.vung-banner h1 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* 2. Vùng Menu dọc bên trái */
+.vung-menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, #C62828, #8E0000);
+  padding: 14px 0;
+}
+
+.vung-menu ul {
+  list-style: none;
+}
+
+.vung-menu li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.vung-menu a {
+  display: block;
+  padding: 11px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14.5px;
+  transition: background-color 0.2s ease;
+}
+
+.vung-menu a:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* 3. Vùng Nội dung chính */
+.vung-chinh {
+  grid-area: main;
+  padding: 24px 28px;
+  background-color: #ffffff;
+}
+
+.vung-chinh h2 {
+  color: #C62828;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.thanh-chu-de {
+  background-color: #ffe082;
+  color: #1f2937;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.hop-noi-dung {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px 24px;
+  background-color: #ffffff;
+}
+
+.hop-noi-dung > p {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.noi-dung-giua {
+  text-align: center;
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+/* 4. Vùng Quảng cáo */
+.vung-quang-cao {
+  grid-area: qc;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+.vung-quang-cao img {
+  width: 100%;
+  max-width: 148px;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Responsive: gộp về 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+  .cong-thong-tin {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .vung-quang-cao {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
